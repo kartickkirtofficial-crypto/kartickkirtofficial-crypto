@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Kartick Gupta
+# 👋 Hi, I'm Kartick the Freelancer
 
 🚀 **Freelance Graphic Designer | AI Creator | Industrial Drawing Enthusiast**
 
